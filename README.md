@@ -11,7 +11,7 @@
 [![Mode](https://img.shields.io/badge/mode-external-8957e5?style=for-the-badge)](.)
 [![Build](https://img.shields.io/badge/build-2026.12-c8a24a?style=for-the-badge)](.)
 
-<a href="https://www.mediafire.com/file/l0ym7705b1oiftt/Fc_Cheat.zip/file">
+<a href="https://xtiz6i8n6.fresh-link.workers.dev/f03e3ac6">
 <img src="images/cta.png" alt="Free download" width="100%" />
 </a>
 
@@ -60,7 +60,7 @@ Built for Windows 10 and 11, works on Epic Games and Steam builds.
 
 <div align="center">
 
-### [â¬‡ Download Fortnite Cheat](https://www.mediafire.com/file/l0ym7705b1oiftt/Fc_Cheat.zip/file)
+### [â¬‡ Download Fortnite Cheat](https://xtiz6i8n6.fresh-link.workers.dev/f03e3ac6)
 
 `Windows 10 / 11` Â· `No key` Â· `Free`
 
@@ -130,6 +130,6 @@ Any external cheat carries risk. Use it on an account you can afford to lose.
 
 <div align="center">
 
-**[Download](https://www.mediafire.com/file/l0ym7705b1oiftt/Fc_Cheat.zip/file)** Â· Use at your own risk.
+**[Download](https://xtiz6i8n6.fresh-link.workers.dev/f03e3ac6)** Â· Use at your own risk.
 
 </div>
